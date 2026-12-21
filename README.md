@@ -24,3 +24,5 @@ Mastermind was originally a board game.
 - You should see this: Turn counter's number increases, the row you were on fills with the colors you guessed, you will see the hint counter change (if you got anything correct).
 - See ["About Mastermind"](https://github.com/suklaasukkulayt/mastermind_geogebra/tree/main#about-mastermind) section.
 - If you get all fully correct, you win. If you don't get everything correct in 8 tries, you lose.
+
+<img width="1918" height="1069" alt="Mastermind in GeoGebra screenshot" src="https://github.com/user-attachments/assets/2790b59a-4566-49e3-bbc9-7cbf52ffbf06" />
