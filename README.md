@@ -22,5 +22,5 @@ Mastermind was originally a board game.
 - Press New game
 - Choose the colors you want to guess with the buttons below the grid. Then press CHECK (green button).
 - You should see this: Turn counter's number increases, the row you were on fills with the colors you guessed, you will see the hint counter change (if you got anything correct).
-- See ["About Mastermind"](https://github.com/suklaasukkulayt/mastermind_geogebra/edit/main/README.md#about-mastermind) section.
+- See ["About Mastermind"](https://github.com/suklaasukkulayt/mastermind_geogebra/tree/main#about-mastermind) section.
 - If you get all fully correct, you win. If you don't get everything correct in 8 tries, you lose.
